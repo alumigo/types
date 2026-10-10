@@ -8,7 +8,6 @@ replace (
 	github.com/alumigo/function => ../function
 	github.com/alumigo/i18n => ../i18n
 	github.com/alumigo/number => ../number
-	github.com/alumigo/reflection => ../reflection
 
 	github.com/alumigo/wrapper => ../wrapper
 )
